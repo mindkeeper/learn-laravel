@@ -49,6 +49,25 @@ We would like to extend our thanks to the following sponsors for funding Laravel
 - **[byte5](https://byte5.de)**
 - **[OP.GG](https://op.gg)**
 
+## API Documentation
+
+This project uses Swagger (OpenAPI) to document the API.
+
+### Accessing the Documentation
+
+Once the development server is running, you can access the Swagger UI at:
+- **URL:** `http://localhost:8000/api/documentation`
+
+### Generating Documentation
+
+If you make changes to the API annotations, you need to re-generate the documentation:
+
+```bash
+php artisan l5-swagger:generate
+```
+
+For more detailed setup instructions, see [SWAGGER_SETUP.md](SWAGGER_SETUP.md).
+
 ## Contributing
 
 Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
